@@ -1,5 +1,6 @@
 """Generate the profile panels from public GitHub data."""
 from chase import chase
+from campfire import campfire
 import json
 import subprocess
 from collections import Counter
@@ -117,7 +118,7 @@ def render(data, dark):
     text(32, 109, detail, 21)
     meta = f'{followers} followers   ·   {repos} public repositories   ·   ★ {stars} star' + ('s' if stars != 1 else '')
     text(32, 142, meta, 17, muted)
-    save('about',f'About me. {bio} {detail} {meta}')
+    save('studio-about',f'About me. {bio} {detail} {meta}')
 
     suffix = '-dark' if dark else ''
     Path(f'assets/chase{suffix}.svg').write_text(chase(dark) + '\n')
@@ -139,8 +140,13 @@ def render(data, dark):
                              (279,current[0],'Current streak',dates(current)),
                              (466,best[0],'Longest streak',dates(best))]:
         color = accent if x == 279 else fg
-        scale = min(5,142/(len(str(n))*6))
-        box.append(pixels(x-(len(str(n))*6-1)*scale/2,90,str(n),scale,color))
+        digits = len(str(n))*6-1
+        extra = 60 if label == 'Current streak' else 0
+        scale = min(5, (160-extra)/digits)
+        left = x-(digits*scale+extra)/2
+        box.append(pixels(left,107.5-3.5*scale,str(n),scale,color))
+        if extra:
+            box.append(campfire(n, left+digits*scale+32))
         text(x,159,label,19,fg,600,'middle')
         text(x,187,period,15,muted,400,'middle')
         captions.append(f'{label} {n} {period}')
@@ -159,7 +165,7 @@ def render(data, dark):
         text(x+18,y+21,f'{100*n/total_bytes:.2f}%',16,muted)
         captions.append(f'{name} {100*n/total_bytes:.2f}%')
         pos += width
-    save('stats','GitHub stats — '+', '.join(captions))
+    save('studio-stats','GitHub stats — '+', '.join(captions))
     return outputs
 
 
