@@ -1,13 +1,18 @@
-![Vivek Tomar · Python, RAG and AI agents](assets/studio.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg">
+  <img width="100%" src="assets/studio.svg" alt="Vivek Tomar — Python, RAG and AI agents">
+</picture>
 
-I build Python tools for searching documents and answering questions. Two things I care about are showing where an answer came from and knowing when to ask a follow-up.
+### <img src="assets/terminal.svg" width="20" alt=""> About me
 
-### Selected projects
+I build tools that help people find answers in documents and trace them back to the original page. I’m also exploring how conversational agents can tell when to ask a follow-up question.
 
-**[Ragline](https://github.com/viivektomar/ragline)** · Document search  
-Each PDF page gets its own parser based on what’s on the page. Ragline combines keyword and vector search, then cites the passages behind each answer.
+### <img src="assets/layers.svg" width="20" alt=""> Tech stack
 
-**[StayChat](https://github.com/viivektomar/Hotel-chat-bot)** · Hotel bookings  
-Guests can switch between English and Hinglish mid-conversation. StayChat remembers the details they’ve given and suggests up to three room combinations with total prices.
+`Python`  `LangGraph`  `LangChain`  `Qdrant`  `SQLite`  `Flask`
 
-<sub>On my desk &nbsp; / &nbsp; Python · LangGraph · Qdrant · SQLite · Flask</sub>
+### <img src="assets/chart.svg" width="20" alt=""> GitHub stats
+
+<!-- stats -->
+**14** public commits · **2** merged PRs · **1** star earned
+<!-- /stats -->

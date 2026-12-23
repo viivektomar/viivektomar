@@ -1,4 +1,4 @@
-name: Update studio monitor
+name: Refresh profile
 on:
   schedule:
     - cron: '17 4 * * *'
@@ -12,15 +12,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Find recent public commits
+      - name: Refresh public stats and studio
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api 'search/commits?q=author:viivektomar+is:public&sort=author-date&order=desc&per_page=50' > "$RUNNER_TEMP/log.json"
-          python3 .github/monitor.py < "$RUNNER_TEMP/log.json"
+        run: python3 .github/monitor.py
       - name: Save changes
         run: |
-          git add assets/studio.svg
+          git add README.md assets/studio.svg assets/studio-dark.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
