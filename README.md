@@ -5,12 +5,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-  <img width="100%" src="assets/about.svg" alt="About Vivek Tomar. Python developer building Ragline, a tool for searching documents and tracing answers back to the original page. 3 followers   ·   13 public repositories   ·   ★ 1 star">
+  <img width="100%" src="assets/about.svg" alt="About me. I build AI agents and search tools in Python. Right now I’m working on Ragline, which lets you search documents and check each answer against the original page. 3 followers   ·   13 public repositories   ·   ★ 1 star">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img width="100%" src="assets/stack.svg" alt="Tech stack — Python, LangGraph, LangChain, Qdrant, SQLite, Flask">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/chase-dark.svg">
+  <img width="100%" src="assets/chase.svg" alt="The studio cat chases a ball of yarn across the rooftops.">
 </picture>
 
 <picture>
