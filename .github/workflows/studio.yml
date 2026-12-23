@@ -15,12 +15,14 @@ jobs:
       - name: Refresh public stats and studio
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 .github/monitor.py
+        run: |
+          python3 .github/monitor.py
+          python3 .github/cards.py
       - name: Save changes
         run: |
-          git add README.md assets/studio.svg assets/studio-dark.svg
+          git add README.md assets/*.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh studio monitor'
+          git commit -m 'Refresh studio and profile cards'
           git push

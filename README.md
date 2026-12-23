@@ -3,16 +3,17 @@
   <img width="100%" src="assets/studio.svg" alt="Vivek Tomar — Python, RAG and AI agents">
 </picture>
 
-### <img src="assets/terminal.svg" width="20" alt=""> About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img width="100%" src="assets/about.svg" alt="About Vivek Tomar. Python developer building Ragline, a tool for searching documents and tracing answers back to the original page. 3 followers   ·   13 public repositories   ·   ★ 1 star">
+</picture>
 
-I build tools that help people find answers in documents and trace them back to the original page. I’m also exploring how conversational agents can tell when to ask a follow-up question.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img width="100%" src="assets/stack.svg" alt="Tech stack — Python, LangGraph, LangChain, Qdrant, SQLite, Flask">
+</picture>
 
-### <img src="assets/layers.svg" width="20" alt=""> Tech stack
-
-`Python`  `LangGraph`  `LangChain`  `Qdrant`  `SQLite`  `Flask`
-
-### <img src="assets/chart.svg" width="20" alt=""> GitHub stats
-
-<!-- stats -->
-**15** public commits · **2** merged PRs · **1** star earned
-<!-- /stats -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img width="100%" src="assets/stats.svg" alt="GitHub stats — Contributions 239 Since Jun 2024, Current streak 6 Dec 18–23, 2026, Longest streak 6 Dec 18–23, 2026, Python 96.82%, Jupyter Notebook 1.19%, C 0.80%, Other 1.20%">
+</picture>

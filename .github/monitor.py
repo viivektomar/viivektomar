@@ -10,18 +10,8 @@ def api(endpoint):
 
 owner = "viivektomar"
 commits = api(f"search/commits?q=author:{owner}+is:public&sort=author-date&order=desc&per_page=50")
-prs = api(f"search/issues?q=author:{owner}+is:pr+is:merged+is:public&per_page=1")
-if commits["incomplete_results"] or prs["incomplete_results"]:
-    raise RuntimeError("GitHub search is incomplete")
-
-stars = 0
-page = 1
-while True:
-    repos = api(f"users/{owner}/repos?type=owner&per_page=100&page={page}")
-    stars += sum(r["stargazers_count"] for r in repos if not r["private"] and not r["fork"])
-    if len(repos) < 100:
-        break
-    page += 1
+if commits["incomplete_results"]:
+    raise RuntimeError("Incomplete commit search")
 
 path = Path("assets/studio.svg")
 svg = path.read_text()
@@ -46,14 +36,3 @@ for day, dark in {"1f2328":"f0f6fc", "59636e":"9198a1", "538476":"83c5ae",
                   "527889":"30455e", "325469":"22374a", "c6a47d":"98765d"}.items():
     night = night.replace("#"+day, "#"+dark)
 Path("assets/studio-dark.svg").write_text(night)
-
-def metric(n, label):
-    return f"**{n:,}** {label}" + ("" if n == 1 else "s")
-
-stats = " · ".join([metric(commits["total_count"], "public commit"),
-                    metric(prs["total_count"], "merged PR"), metric(stars, "star") + " earned"])
-readme = Path("README.md")
-start, end = "<!-- stats -->", "<!-- /stats -->"
-before, rest = readme.read_text().split(start)
-_, after = rest.split(end)
-readme.write_text(f"{before}{start}\n{stats}\n{end}{after}")

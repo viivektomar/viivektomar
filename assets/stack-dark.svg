@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 132" width="960" height="132" font-family="Arial, sans-serif">
+<rect x="1" y="1" width="958" height="130" rx="14" fill="#161b22" stroke="#30363d"/>
+<path transform="translate(32 28) scale(2.3)" fill="#3fb950" d="M1 0h1v1h-1zM2 1h1v1h-1zM3 2h1v1h-1zM4 3h1v1h-1zM3 4h1v1h-1zM2 5h1v1h-1zM1 6h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM14 1h1v1h-1zM14 2h1v1h-1zM14 3h1v1h-1zM14 4h1v1h-1zM14 5h1v1h-1zM14 6h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM18 1h1v1h-1zM18 2h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM18 4h1v1h-1zM18 5h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM24 1h1v1h-1zM24 2h1v1h-1zM24 3h1v1h-1zM24 4h1v1h-1zM24 5h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM30 0h1v1h-1zM34 0h1v1h-1zM30 1h1v1h-1zM34 1h1v1h-1zM30 2h1v1h-1zM34 2h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM32 3h1v1h-1zM33 3h1v1h-1zM34 3h1v1h-1zM30 4h1v1h-1zM34 4h1v1h-1zM30 5h1v1h-1zM34 5h1v1h-1zM30 6h1v1h-1zM34 6h1v1h-1zM43 0h1v1h-1zM44 0h1v1h-1zM45 0h1v1h-1zM46 0h1v1h-1zM42 1h1v1h-1zM42 2h1v1h-1zM43 3h1v1h-1zM44 3h1v1h-1zM45 3h1v1h-1zM46 4h1v1h-1zM46 5h1v1h-1zM42 6h1v1h-1zM43 6h1v1h-1zM44 6h1v1h-1zM45 6h1v1h-1zM48 0h1v1h-1zM49 0h1v1h-1zM50 0h1v1h-1zM51 0h1v1h-1zM52 0h1v1h-1zM50 1h1v1h-1zM50 2h1v1h-1zM50 3h1v1h-1zM50 4h1v1h-1zM50 5h1v1h-1zM50 6h1v1h-1zM55 0h1v1h-1zM56 0h1v1h-1zM57 0h1v1h-1zM54 1h1v1h-1zM58 1h1v1h-1zM54 2h1v1h-1zM58 2h1v1h-1zM54 3h1v1h-1zM55 3h1v1h-1zM56 3h1v1h-1zM57 3h1v1h-1zM58 3h1v1h-1zM54 4h1v1h-1zM58 4h1v1h-1zM54 5h1v1h-1zM58 5h1v1h-1zM54 6h1v1h-1zM58 6h1v1h-1zM61 0h1v1h-1zM62 0h1v1h-1zM63 0h1v1h-1zM64 0h1v1h-1zM60 1h1v1h-1zM60 2h1v1h-1zM60 3h1v1h-1zM60 4h1v1h-1zM60 5h1v1h-1zM61 6h1v1h-1zM62 6h1v1h-1zM63 6h1v1h-1zM64 6h1v1h-1zM66 0h1v1h-1zM70 0h1v1h-1zM66 1h1v1h-1zM69 1h1v1h-1zM66 2h1v1h-1zM68 2h1v1h-1zM66 3h1v1h-1zM67 3h1v1h-1zM66 4h1v1h-1zM68 4h1v1h-1zM66 5h1v1h-1zM69 5h1v1h-1zM66 6h1v1h-1zM70 6h1v1h-1z"/>
+<rect x="32" y="64" width="126" height="43" rx="7" fill="#212830" stroke="#30363d"/>
+<text x="95.0" y="92" fill="#f0f6fc" text-anchor="middle" font-size="20" font-weight="600">Python</text>
+<rect x="171" y="64" width="170" height="43" rx="7" fill="#212830" stroke="#30363d"/>
+<text x="256.0" y="92" fill="#f0f6fc" text-anchor="middle" font-size="20" font-weight="600">LangGraph</text>
+<rect x="354" y="64" width="165" height="43" rx="7" fill="#212830" stroke="#30363d"/>
+<text x="436.5" y="92" fill="#f0f6fc" text-anchor="middle" font-size="20" font-weight="600">LangChain</text>
+<rect x="532" y="64" width="135" height="43" rx="7" fill="#212830" stroke="#30363d"/>
+<text x="599.5" y="92" fill="#f0f6fc" text-anchor="middle" font-size="20" font-weight="600">Qdrant</text>
+<rect x="680" y="64" width="125" height="43" rx="7" fill="#212830" stroke="#30363d"/>
+<text x="742.5" y="92" fill="#f0f6fc" text-anchor="middle" font-size="20" font-weight="600">SQLite</text>
+<rect x="818" y="64" width="110" height="43" rx="7" fill="#212830" stroke="#30363d"/>
+<text x="873.0" y="92" fill="#f0f6fc" text-anchor="middle" font-size="20" font-weight="600">Flask</text>
+</svg>
