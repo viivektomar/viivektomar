@@ -10,10 +10,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/chase-dark.svg">
-  <img width="100%" src="assets/chase.svg" alt="The studio cat chases a ball of yarn across the rooftops.">
+  <img width="100%" src="assets/chase.svg" alt="The studio cat chases a snowball across the rooftops.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/studio-stats-dark.svg">
-  <img width="100%" src="assets/studio-stats.svg" alt="GitHub stats — Contributions 244 Since Jun 2024, Current streak 7 Dec 18–24, 2026, Longest streak 7 Dec 18–24, 2026, Python 96.82%, Jupyter Notebook 1.19%, C 0.80%, Other 1.20%">
+  <img width="100%" src="assets/studio-stats.svg" alt="GitHub stats — Contributions 247 Since Jun 2024, Current streak 7 Dec 18–24, 2026, Longest streak 7 Dec 18–24, 2026, Python 96.82%, Jupyter Notebook 1.19%, C 0.80%, Other 1.20%">
 </picture>

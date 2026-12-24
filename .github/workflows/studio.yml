@@ -1,8 +1,10 @@
 name: Refresh profile
 on:
   schedule:
-    - cron: '17 4 * * *'
+    - cron: '2,32 * * * *'
   workflow_dispatch:
+
+concurrency: profile-refresh
 
 permissions:
   contents: write
@@ -16,7 +18,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python3 .github/monitor.py
+          python3 -m unittest discover -s .github
           python3 .github/cards.py
       - name: Save changes
         run: |

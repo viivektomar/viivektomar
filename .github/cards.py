@@ -1,10 +1,12 @@
 """Generate the profile panels from public GitHub data."""
-from chase import chase
+from seasons import scene, make, TOYS
+from monitor import refresh
+from zoneinfo import ZoneInfo
 from campfire import campfire
 import json
 import subprocess
 from collections import Counter
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -46,10 +48,9 @@ def streaks(days, today):
     return current, best
 
 
-def profile():
+def profile(today):
     user = query('createdAt followers{totalCount} repositories(privacy:PUBLIC,ownerAffiliations:OWNER){totalCount}')
     start = date.fromisoformat(user["createdAt"][:10])
-    today = datetime.now(timezone.utc).date()
     days = history(start, today)
     current, best = streaks(days, today)
     counts = Counter()
@@ -92,7 +93,7 @@ def pixels(x, y, label, scale, color):
     return f'<path transform="translate({x} {y}) scale({scale})" fill="{color}" d="{"".join(path)}"/>'
 
 
-def render(data, dark):
+def render(data, dark, template, season, period):
     followers, repos, stars, start, total, current, best, counts = data
     bg, border, fg, muted, accent = (
         ("#161b22","#30363d","#f0f6fc","#a6b0bc","#96becb") if dark else
@@ -121,8 +122,10 @@ def render(data, dark):
     save('studio-about',f'About me. {bio} {detail} {meta}')
 
     suffix = '-dark' if dark else ''
-    Path(f'assets/chase{suffix}.svg').write_text(chase(dark) + '\n')
-    outputs.append(('chase', 'The studio cat chases a ball of yarn across the rooftops.'))
+    studio, rooftop = make(template, season, period, dark)
+    Path(f'assets/studio{suffix}.svg').write_text(studio)
+    Path(f'assets/chase{suffix}.svg').write_text(rooftop + '\n')
+    outputs.append(('chase', f'The studio cat chases {TOYS[season]} across the rooftops.'))
 
     box = title("GITHUB STATS", 236)
     box.append(f'<path stroke="{border}" d="M559 26v184M183 87v105M374 87v105"/>')
@@ -170,9 +173,11 @@ def render(data, dark):
 
 
 if __name__ == '__main__':
-    data = profile()
-    render(data, True)
-    panels = render(data, False)
+    now = datetime.now(ZoneInfo("Asia/Kolkata"))
+    data = profile(now.date())
+    template = refresh(Path(".github/studio.svg").read_text())
+    render(data, True, template, *scene(now))
+    panels = render(data, False, template, *scene(now))
     readme = Path('README.md')
     banner = readme.read_text().split('</picture>')[0] + '</picture>'
     for name, alt in panels:
