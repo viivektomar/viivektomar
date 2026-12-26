@@ -11,7 +11,7 @@ text{font-family:monospace;font-weight:normal}
 @keyframes l{0%,100%{transform:translateY(0)}33%{transform:translateY(-7px)}66%{transform:translateY(-14px)}}
 }
 </style>
-<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#819fc5"/><stop offset=".6" stop-color="#c2deeb"/><stop offset="1" stop-color="#f2f5fc"/></linearGradient><clipPath id="screen"><rect x="220" y="65" width="91" height="21"/></clipPath></defs>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4c99cc"/><stop offset=".6" stop-color="#c2deeb"/><stop offset="1" stop-color="#f2f5fc"/></linearGradient><clipPath id="screen"><rect x="220" y="65" width="91" height="21"/></clipPath></defs>
 <g transform="translate(-18 0)">
 <path fill="#1f2328" d="M21.0 51.0h2.5v2.5h-2.5z"/>
 <path fill="#1f2328" d="M31.0 51.0h2.5v2.5h-2.5z"/>
@@ -140,22 +140,22 @@ text{font-family:monospace;font-weight:normal}
 </g>
 <path fill="#1c343e" d="M230 4h153v89h-153z"/>
 <path fill="url(#sky)" d="M234 8h145v80h-145z"/>
-<style>@keyframes drift{to{transform:translate(var(--x),var(--y))}}@media(prefers-reduced-motion:reduce){g{animation:none!important}}</style><clipPath id="pane"><rect x="234" y="8" width="145" height="80"/></clipPath><g clip-path="url(#pane)"><g transform="translate(-32 9)" opacity="1"><path fill="#fff4ce" d="M323 18h12v20h-12z"/>
-<path fill="#fff4ce" d="M321 20h16v16h-16z"/>
-<path fill="#fff4ce" d="M320 22h18v12h-18z"/>
-<path fill="#fff4ce" d="M319 24h20v8h-20z"/>
-</g><path fill="#ffead1" d="M244 32h24v1h-24z"/>
-<path fill="#ffead1" d="M252 30h11v2h-11z"/>
-<path fill="#ffead1" d="M238 35h14v1h-14z"/>
-<path fill="#ffead1" d="M281 20h24v1h-24z"/>
-<path fill="#ffead1" d="M289 18h11v2h-11z"/>
-<path fill="#ffead1" d="M275 23h14v1h-14z"/>
-<path fill="#ffead1" d="M352 35h24v1h-24z"/>
-<path fill="#ffead1" d="M360 33h11v2h-11z"/>
-<path fill="#ffead1" d="M346 38h14v1h-14z"/>
-<path fill="#ffead1" d="M314 41h24v1h-24z"/>
-<path fill="#ffead1" d="M322 39h11v2h-11z"/>
-<path fill="#ffead1" d="M308 44h14v1h-14z"/>
+<style>@keyframes drift{to{transform:translate(var(--x),var(--y))}}@media(prefers-reduced-motion:reduce){g{animation:none!important}}</style><clipPath id="pane"><rect x="234" y="8" width="145" height="80"/></clipPath><g clip-path="url(#pane)"><g transform="translate(0 -6)" opacity="1"><path fill="#fff5b8" d="M323 18h12v20h-12z"/>
+<path fill="#fff5b8" d="M321 20h16v16h-16z"/>
+<path fill="#fff5b8" d="M320 22h18v12h-18z"/>
+<path fill="#fff5b8" d="M319 24h20v8h-20z"/>
+</g><path fill="#e3f5f6" d="M244 32h24v1h-24z"/>
+<path fill="#e3f5f6" d="M252 30h11v2h-11z"/>
+<path fill="#e3f5f6" d="M238 35h14v1h-14z"/>
+<path fill="#e3f5f6" d="M281 20h24v1h-24z"/>
+<path fill="#e3f5f6" d="M289 18h11v2h-11z"/>
+<path fill="#e3f5f6" d="M275 23h14v1h-14z"/>
+<path fill="#e3f5f6" d="M352 35h24v1h-24z"/>
+<path fill="#e3f5f6" d="M360 33h11v2h-11z"/>
+<path fill="#e3f5f6" d="M346 38h14v1h-14z"/>
+<path fill="#e3f5f6" d="M314 41h24v1h-24z"/>
+<path fill="#e3f5f6" d="M322 39h11v2h-11z"/>
+<path fill="#e3f5f6" d="M308 44h14v1h-14z"/>
 <path fill="#8ea9c2" d="M234 44h10v44h-10z"/><rect x="234" y="44" width="10" height="1" fill="#d6efff"/>
 <path fill="#8ea9c2" d="M236 41h2v3h-2z"/>
 <path fill="#627f9b" d="M236 62h2v2h-2z"/>
