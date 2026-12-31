@@ -15,5 +15,5 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/studio-stats-dark.svg">
-  <img width="100%" src="assets/studio-stats.svg" alt="GitHub stats — Contributions 277 Since Jun 2024, Current streak 14 Dec 18–31, 2026, Longest streak 14 Dec 18–31, 2026, Python 96.82%, Jupyter Notebook 1.19%, C 0.80%, Other 1.20%">
+  <img width="100%" src="assets/studio-stats.svg" alt="GitHub stats — Contributions 278 Since Jun 2024, Current streak 15 Dec 18 – Jan 01, Longest streak 15 Dec 18 – Jan 01, Python 96.82%, Jupyter Notebook 1.19%, C 0.80%, Other 1.20%">
 </picture>
